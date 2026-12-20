@@ -1,16 +1,16 @@
-## Hi there 👋
+<img src="https://maleesha.site/maleesha-portfolio/maleesha-jeewaranga.jpg" alt="Maleesha Jeewaranga" width="150" align="right">
 
-<!--
-**jeewarangamaleesha5-png/jeewarangamaleesha5-png** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Maleesha Jeewaranga
 
-Here are some ideas to get you started:
+**Electrical Engineer** · Sri Lanka
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I work on electrical power systems, industrial electrical installations, protection systems and PLC-based control.
+
+- 🌐 Portfolio: **[maleesha.site](https://maleesha.site)**
+- 🛠️ Software: **[Malex Automation Studio](https://malex.maleesha.site)** - offline PLC programming, panel wiring and virtual commissioning for Windows
+- 💼 LinkedIn: [maleesha-jeewaranga](https://www.linkedin.com/in/maleesha-jeewaranga-b86450418/)
+- ✉️ Email: jeewarangamaleesha5@gmail.com
+
+### Focus areas
+
+Electrical power and installation · Motor control and drives · Protection systems · PLC programming · SCADA and HMI · Industrial automation
